@@ -1,0 +1,31 @@
+.Signup-container {
+    
+    width: 200hvw;
+    max-width: 400px;
+    margin: 250px;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 25px 25px 25px;
+    border-radius: 8px;
+    background-color: black;
+}
+
+body {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+}
+body {
+    background-image: url("https://images.pexels.com/photos/695644/pexels-photo-695644.jpeg?cs=srgb&dl=pexels-byrahul-695644.jpg&fm=jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+label {
+    color: rgb(169, 97, 9);
+    font-weight: bold;
+}
